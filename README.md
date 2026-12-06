@@ -1,21 +1,21 @@
-# Open Source Projects to Contribute To (Ranked by Maintainer Reply Rate)
+# Open source projects to contribute to
 
-Data from **[Porchlamp](https://porchlamp.org/)** (snapshot `2026-11-10`, 11,000 active projects, 1,726,942 outside pull requests followed).
-Unlike star lists, every repository below is ranked by whether maintainers actually reply to, review, and merge pull requests from outside contributors.
+Projects ranked by what happens to a stranger's pull request, not by stars.
+Data from [Porchlamp](https://porchlamp.org/) (snapshot `2026-11-10`, 11,000 active projects, 1,726,942 outside pull requests followed).
 
-## Quick Links by Language & Goal
+## By language and lens
 
-- **[Python](https://porchlamp.org/python/)** — [Beginners / First-Timers](https://porchlamp.org/python/first-timers/) · [Fastest Replies](https://porchlamp.org/python/fastest-replies/)
-- **[JavaScript](https://porchlamp.org/javascript/)** — [Beginners / First-Timers](https://porchlamp.org/javascript/first-timers/) · [Fastest Replies](https://porchlamp.org/javascript/fastest-replies/)
-- **[Go](https://porchlamp.org/go/)** — [Beginners / First-Timers](https://porchlamp.org/go/first-timers/) · [Fastest Replies](https://porchlamp.org/go/fastest-replies/)
-- **[C and C++](https://porchlamp.org/c-cpp/)** — [Beginners / First-Timers](https://porchlamp.org/c-cpp/first-timers/) · [Fastest Replies](https://porchlamp.org/c-cpp/fastest-replies/)
-- **[Rust](https://porchlamp.org/rust/)** — [Beginners / First-Timers](https://porchlamp.org/rust/first-timers/) · [Fastest Replies](https://porchlamp.org/rust/fastest-replies/)
-- **[Java](https://porchlamp.org/java/)** — [Beginners / First-Timers](https://porchlamp.org/java/first-timers/) · [Fastest Replies](https://porchlamp.org/java/fastest-replies/)
-- **[All First-Timer Friendly Projects](https://porchlamp.org/first-timers/)** · **[Fastest Replies Overall](https://porchlamp.org/fastest-replies/)** · **[Research Report: Black Holes](https://porchlamp.org/black-holes/)**
+- [Python](https://porchlamp.org/python/): [first-timers](https://porchlamp.org/python/first-timers/) · [fastest replies](https://porchlamp.org/python/fastest-replies/)
+- [JavaScript](https://porchlamp.org/javascript/): [first-timers](https://porchlamp.org/javascript/first-timers/) · [fastest replies](https://porchlamp.org/javascript/fastest-replies/)
+- [Go](https://porchlamp.org/go/): [first-timers](https://porchlamp.org/go/first-timers/) · [fastest replies](https://porchlamp.org/go/fastest-replies/)
+- [C and C++](https://porchlamp.org/c-cpp/): [first-timers](https://porchlamp.org/c-cpp/first-timers/) · [fastest replies](https://porchlamp.org/c-cpp/fastest-replies/)
+- [Rust](https://porchlamp.org/rust/): [first-timers](https://porchlamp.org/rust/first-timers/) · [fastest replies](https://porchlamp.org/rust/fastest-replies/)
+- [Java](https://porchlamp.org/java/): [first-timers](https://porchlamp.org/java/first-timers/) · [fastest replies](https://porchlamp.org/java/fastest-replies/)
+- All languages: [first-timers](https://porchlamp.org/first-timers/) · [fastest replies](https://porchlamp.org/fastest-replies/) · [first pull requests report](https://porchlamp.org/first-pull-requests/)
 
-## Top 25 Overall Responsive Open Source Projects
+## Top 25 overall
 
-| # | Repository | Tier | Median first reply | No reply (14d) | Porchlamp |
+| # | Repository | Tier | Median first reply | No reply (14d) | Score |
 |---:|---|:---:|---:|---:|---:|
 | 1 | [ant-design/ant-design](https://porchlamp.org/projects/ant-design/ant-design/) | `A` | 7.1 hours | 17% | 84.42 |
 | 2 | [kornia/kornia](https://porchlamp.org/projects/kornia/kornia/) | `A` | 8.6 hours | 2% | 83.91 |
@@ -43,11 +43,11 @@ Unlike star lists, every repository below is ranked by whether maintainers actua
 | 24 | [containerd/containerd](https://porchlamp.org/projects/containerd/containerd/) | `A` | 3.4 hours | 32% | 78.28 |
 | 25 | [getsentry/sentry](https://porchlamp.org/projects/getsentry/sentry/) | `B` | 2 hours | 6% | 78.26 |
 
-## Top 25 Open Source Projects for First-Time Contributors
+## Top 25 for first-time contributors
 
-Projects that merged newcomers' pull requests or keep unclaimed newcomer issues ready ([live filter](https://porchlamp.org/first-timers/)).
+Projects that merged newcomers' pull requests or keep unclaimed newcomer issues open ([full list](https://porchlamp.org/first-timers/)).
 
-| # | Repository | Tier | Median first reply | No reply (14d) | Porchlamp |
+| # | Repository | Tier | Median first reply | No reply (14d) | Score |
 |---:|---|:---:|---:|---:|---:|
 | 1 | [nexu-io/open-design](https://porchlamp.org/projects/nexu-io/open-design/) | `B` | 6 minutes | 1% | 87.39 |
 | 2 | [kornia/kornia](https://porchlamp.org/projects/kornia/kornia/) | `B` | 8.6 hours | 2% | 86.85 |
@@ -75,9 +75,9 @@ Projects that merged newcomers' pull requests or keep unclaimed newcomer issues 
 | 24 | [velero-io/velero](https://porchlamp.org/projects/velero-io/velero/) | `B` | 13.2 hours | 4% | 81.93 |
 | 25 | [jupyterlab/jupyterlab](https://porchlamp.org/projects/jupyterlab/jupyterlab/) | `B` | 15.5 hours | 13% | 81.88 |
 
-## Top 15 Python Projects ([all 871 on Porchlamp](https://porchlamp.org/python/))
+## Top 15 Python ([all 871](https://porchlamp.org/python/))
 
-| # | Repository | Tier | Median first reply | No reply (14d) | Porchlamp |
+| # | Repository | Tier | Median first reply | No reply (14d) | Score |
 |---:|---|:---:|---:|---:|---:|
 | 1 | [kornia/kornia](https://porchlamp.org/projects/kornia/kornia/) | `A` | 8.6 hours | 2% | 83.91 |
 | 2 | [matplotlib/matplotlib](https://porchlamp.org/projects/matplotlib/matplotlib/) | `A` | 4.4 hours | 7% | 80.74 |
@@ -95,9 +95,9 @@ Projects that merged newcomers' pull requests or keep unclaimed newcomer issues 
 | 14 | [numpy/numpy](https://porchlamp.org/projects/numpy/numpy/) | `A` | 3.4 hours | 7% | 74.78 |
 | 15 | [The-PR-Agent/pr-agent](https://porchlamp.org/projects/the-pr-agent/pr-agent/) | `A` | 8.3 hours | 3% | 74.73 |
 
-## Top 15 JavaScript Projects ([all 1,203 on Porchlamp](https://porchlamp.org/javascript/))
+## Top 15 JavaScript ([all 1,203](https://porchlamp.org/javascript/))
 
-| # | Repository | Tier | Median first reply | No reply (14d) | Porchlamp |
+| # | Repository | Tier | Median first reply | No reply (14d) | Score |
 |---:|---|:---:|---:|---:|---:|
 | 1 | [ant-design/ant-design](https://porchlamp.org/projects/ant-design/ant-design/) | `A` | 7.1 hours | 17% | 84.42 |
 | 2 | [meshery/meshery](https://porchlamp.org/projects/meshery/meshery/) | `B` | 4.9 hours | 15% | 82.76 |
@@ -115,9 +115,9 @@ Projects that merged newcomers' pull requests or keep unclaimed newcomer issues 
 | 14 | [vercel/next.js](https://porchlamp.org/projects/vercel/next.js/) | `A` | 15.3 hours | 36% | 75.31 |
 | 15 | [nexu-io/open-design](https://porchlamp.org/projects/nexu-io/open-design/) | `A` | 6 minutes | 1% | 75.18 |
 
-## Top 15 Go Projects ([all 583 on Porchlamp](https://porchlamp.org/go/))
+## Top 15 Go ([all 583](https://porchlamp.org/go/))
 
-| # | Repository | Tier | Median first reply | No reply (14d) | Porchlamp |
+| # | Repository | Tier | Median first reply | No reply (14d) | Score |
 |---:|---|:---:|---:|---:|---:|
 | 1 | [kedacore/keda](https://porchlamp.org/projects/kedacore/keda/) | `A` | 11.2 hours | 18% | 80.20 |
 | 2 | [argoproj/argo-cd](https://porchlamp.org/projects/argoproj/argo-cd/) | `A` | 14.4 hours | 23% | 78.80 |
@@ -135,9 +135,9 @@ Projects that merged newcomers' pull requests or keep unclaimed newcomer issues 
 | 14 | [prometheus/alertmanager](https://porchlamp.org/projects/prometheus/alertmanager/) | `A` | 19.9 hours | 12% | 74.44 |
 | 15 | [prometheus/client_golang](https://porchlamp.org/projects/prometheus/client_golang/) | `A` | 2.1 days | 32% | 74.42 |
 
-## Top 15 C and C++ Projects ([all 558 on Porchlamp](https://porchlamp.org/c-cpp/))
+## Top 15 C and C++ ([all 558](https://porchlamp.org/c-cpp/))
 
-| # | Repository | Tier | Median first reply | No reply (14d) | Porchlamp |
+| # | Repository | Tier | Median first reply | No reply (14d) | Score |
 |---:|---|:---:|---:|---:|---:|
 | 1 | [ggml-org/llama.cpp](https://porchlamp.org/projects/ggml-org/llama.cpp/) | `A` | 6.4 hours | 20% | 82.94 |
 | 2 | [organicmaps/organicmaps](https://porchlamp.org/projects/organicmaps/organicmaps/) | `A` | 3.2 hours | 9% | 80.54 |
@@ -155,9 +155,9 @@ Projects that merged newcomers' pull requests or keep unclaimed newcomer issues 
 | 14 | [google/benchmark](https://porchlamp.org/projects/google/benchmark/) | `A` | 3.8 hours | 3% | 73.70 |
 | 15 | [XRPLF/rippled](https://porchlamp.org/projects/xrplf/rippled/) | `A` | 5.8 hours | 23% | 73.47 |
 
-## Top 15 Rust Projects ([all 562 on Porchlamp](https://porchlamp.org/rust/))
+## Top 15 Rust ([all 562](https://porchlamp.org/rust/))
 
-| # | Repository | Tier | Median first reply | No reply (14d) | Porchlamp |
+| # | Repository | Tier | Median first reply | No reply (14d) | Score |
 |---:|---|:---:|---:|---:|---:|
 | 1 | [rust-lang/rust](https://porchlamp.org/projects/rust-lang/rust/) | `A` | 1.2 hours | 5% | 83.36 |
 | 2 | [servo/rust-smallvec](https://porchlamp.org/projects/servo/rust-smallvec/) | `S` | 35 minutes | 1% | 83.01 |
@@ -175,9 +175,9 @@ Projects that merged newcomers' pull requests or keep unclaimed newcomer issues 
 | 14 | [image-rs/image](https://porchlamp.org/projects/image-rs/image/) | `A` | 4.2 hours | 9% | 75.26 |
 | 15 | [tokio-rs/axum](https://porchlamp.org/projects/tokio-rs/axum/) | `A` | 13.3 hours | 22% | 75.19 |
 
-## Top 15 Java Projects ([all 267 on Porchlamp](https://porchlamp.org/java/))
+## Top 15 Java ([all 267](https://porchlamp.org/java/))
 
-| # | Repository | Tier | Median first reply | No reply (14d) | Porchlamp |
+| # | Repository | Tier | Median first reply | No reply (14d) | Score |
 |---:|---|:---:|---:|---:|---:|
 | 1 | [quarkusio/quarkus](https://porchlamp.org/projects/quarkusio/quarkus/) | `A` | 12.9 hours | 9% | 81.18 |
 | 2 | [keycloak/keycloak](https://porchlamp.org/projects/keycloak/keycloak/) | `A` | 20.8 hours | 15% | 79.11 |
@@ -197,5 +197,5 @@ Projects that merged newcomers' pull requests or keep unclaimed newcomer issues 
 
 ---
 
-Auto-generated from verified static snapshot `2026-11-10` (`https://porchlamp.org/data/latest.json`). Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-Source engine: https://github.com/pctablet505/porchlamp-engine · Methodology: https://porchlamp.org/methodology/
+Generated from snapshot `2026-11-10` (`https://porchlamp.org/data/latest.json`). Data licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Engine: https://github.com/pctablet505/porchlamp-engine · Methodology: https://porchlamp.org/methodology/
