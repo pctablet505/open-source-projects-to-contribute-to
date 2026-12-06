@@ -11,7 +11,7 @@ Data from [Porchlamp](https://porchlamp.org/) (snapshot `2026-11-10`, 11,000 act
 - [C and C++](https://porchlamp.org/c-cpp/): [first-timers](https://porchlamp.org/c-cpp/first-timers/) · [fastest replies](https://porchlamp.org/c-cpp/fastest-replies/)
 - [Rust](https://porchlamp.org/rust/): [first-timers](https://porchlamp.org/rust/first-timers/) · [fastest replies](https://porchlamp.org/rust/fastest-replies/)
 - [Java](https://porchlamp.org/java/): [first-timers](https://porchlamp.org/java/first-timers/) · [fastest replies](https://porchlamp.org/java/fastest-replies/)
-- All languages: [first-timers](https://porchlamp.org/first-timers/) · [fastest replies](https://porchlamp.org/fastest-replies/) · [first pull requests report](https://porchlamp.org/first-pull-requests/)
+- All languages: [first-timers](https://porchlamp.org/first-timers/) · [fastest replies](https://porchlamp.org/fastest-replies/) · [good first issues](https://porchlamp.org/issues/) · [first pull requests report](https://porchlamp.org/first-pull-requests/)
 
 ## Top 25 overall
 
